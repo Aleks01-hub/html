@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html>
+    <lang="pt-BR">
+    <head>
+        <meta charset="utf-8">
+        <title>Front-End</title>
+    </head>
+    <body>
+        <header>
+            <h1>Formulario HTML</h1>
+            <p>Preencha os dados abaixo.</p>
+            <nav aria-label="Navegação Principal">
+                <a href="#dados_pessoais">Dados pessoais</a>
+            </nav>
+        </header>
+        <main><br>
+            <form action="/inscricao" , method="GET">
+                <fieldset>
+                    <p>
+                        <label for="nome">Nome Completo:</label>
+                        <input
+                            id="nome"
+                            type="text"
+                            autocomplete="on"
+                            minlength="3"
+                            maxlength="100"
+                            placeholder="Digite seu nome completo"
+                            required
+                        >
+                    </p>
+                    <p>
+                        <label for="email">E-mail: </label>
+                        <input
+                            id="email"
+                            type="email"
+                            autocomplete="on"
+                            placeholder="email@exemplo.com"
+                            required
+                        >
+                            
+                    </p>
+                    <p>
+                        <label for="telefone">Telefone: </label>
+                        <input 
+                            id="telefone"
+                            type="tel"
+                            autocomplete="on"
+                            placeholder="(00) 0000-0000"
+                            pattern="\([0-9]{2}\)"
+                        >
+                    </p>
+                </fieldset>
+                <p>
+                    <button type="submit">Enviar</button>
+                    <button type="reset">Limpar Formulário</button>
+                </p>
+            </form>
+        </main>
+
+    </body>
+</html>
